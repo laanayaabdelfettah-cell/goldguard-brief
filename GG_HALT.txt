@@ -1,0 +1,2 @@
+RUN
+# Emergency stop for GoldGuard_X. Change the first word to HALT and commit: the robot closes its trades and stops (within ~15 min). Change back to RUN to restart.
